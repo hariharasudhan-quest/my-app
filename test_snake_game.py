@@ -30,6 +30,13 @@ class GameStateTests(unittest.TestCase):
         state.step()
         self.assertTrue(state.game_over)
 
+    def test_self_collision_ends_game(self) -> None:
+        state = self.new_state()
+        state.snake = [(3, 3), (3, 4), (2, 4), (2, 3)]
+        state.direction = state.pending_direction = Direction.DOWN
+        state.step()
+        self.assertTrue(state.game_over)
+
     def test_moving_into_departing_tail_is_allowed(self) -> None:
         state = self.new_state()
         state.snake = [(3, 3), (3, 4), (2, 4), (2, 3)]
