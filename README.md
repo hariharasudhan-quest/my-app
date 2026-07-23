@@ -4,8 +4,8 @@ A small, dependency-free Snake game written in Python with Tkinter.
 
 ## Run it
 
-Prerequisite: Python 3 with Tkinter (it is included with most standard Python
-installations).
+Prerequisite: Python 3 with Tkinter and a graphical display (Tkinter is
+included with most standard Python installations).
 
 ```sh
 python3 snake_game.py
