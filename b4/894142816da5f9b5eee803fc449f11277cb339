@@ -1,0 +1,29 @@
+app.py
+  s_e1c249d3d7cf20::t_1c1a4bccacf0bb 1-99
+test_notes.py
+  s_e1c249d3d7cf20::t_48723b81114a46 3,9,12
+  s_e1c249d3d7cf20::t_dbf73b7327889a 1-2,4-8,10-11,13-20,23-28,31-33,37,48-53,57-60,63-65,69-75,79-84,87-89,93-95,99-100,102-103,106-108
+  s_e1c249d3d7cf20::t_ee98a155aba979 21-22,29-30,34-36,38-47,54-56,61-62,66-68,76-78,85-86,90-92,96-98,101,104-105,109-111
+README.md
+  s_e1c249d3d7cf20::t_97259f995dfbb6 1-54
+.gitignore
+  s_e1c249d3d7cf20::t_90487bbc94fa69 1-4
+requirements.txt
+  s_e1c249d3d7cf20::t_ac7064232da37d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "b4894142816da5f9b5eee803fc449f11277cb339",
+  "prompts": {},
+  "sessions": {
+    "s_e1c249d3d7cf20": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_06cb4f512ffeYqzMbG4mkzkZI4",
+        "model": "glm-5.2"
+      },
+      "human_author": "hariharasudhan-quest <harihara.sudhan@quest1.io>"
+    }
+  }
+}
